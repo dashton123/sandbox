@@ -1,0 +1,68 @@
+# Active deals tracked by dealwatch.
+# Each deal lists keywords / contacts the connectors use to attribute signals.
+# `stall_days` overrides the default thresholds in dealwatcher/config.py.
+
+defaults:
+  stall_days:
+    outbound: 7      # flag if no outbound from us in this many days
+    inbound: 14      # flag if no inbound from counterparty in this many days
+    meeting: 28      # flag if no meeting in this many days
+
+deals:
+  - id: apollo
+    name: Apollo
+    counterparty: Apollo Global Management
+    stage: diligence
+    keywords: [apollo, "apollo global"]
+    contacts: []           # fill in once known: [name@apollo.com, ...]
+    drive_query: 'name contains "Apollo"'
+    stall_days:
+      outbound: 5
+      inbound: 10
+
+  - id: qxo_phase2
+    name: QXO Phase 2
+    counterparty: QXO
+    stage: term_sheet
+    keywords: ["qxo", "phase 2", "qxo phase 2"]
+    contacts: []
+    drive_query: 'name contains "QXO"'
+
+  - id: mubadala
+    name: Mubadala
+    counterparty: Mubadala Investment Company
+    stage: intro
+    keywords: [mubadala]
+    contacts: []
+    drive_query: 'name contains "Mubadala"'
+    stall_days:
+      outbound: 14         # sovereign — slower cadence is normal
+      inbound: 28
+      meeting: 60
+
+  - id: core_specialty
+    name: Core Specialty
+    counterparty: Core Specialty Insurance
+    stage: diligence
+    keywords: ["core specialty"]
+    contacts: []
+    drive_query: 'name contains "Core Specialty"'
+
+  - id: purehealth
+    name: PureHealth
+    counterparty: PureHealth
+    stage: intro
+    keywords: [purehealth, "pure health"]
+    contacts: []
+    drive_query: 'name contains "PureHealth" or name contains "Pure Health"'
+
+  - id: humain
+    name: HUMAIN
+    counterparty: HUMAIN
+    stage: intro
+    keywords: [humain]
+    contacts: []
+    drive_query: 'name contains "HUMAIN"'
+    stall_days:
+      outbound: 14
+      inbound: 28
