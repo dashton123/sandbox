@@ -1,0 +1,19 @@
+[project]
+name = "investor-update-drafter"
+version = "0.1.0"
+description = "Pulls ARR, deal movement, hires, and key wins from connected systems and drafts a monthly investor update in your voice."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+investor-update = "investor_update.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
