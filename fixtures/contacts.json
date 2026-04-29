@@ -1,0 +1,30 @@
+[
+  {
+    "email": "ginni.r@example.com",
+    "name": "Ginni Rometty",
+    "title": "Board chair",
+    "company": "Example Capital",
+    "notes": "Direct, prefers numbers over narrative. Weekly cadence. Daughter started at Brown last fall (mentioned twice, low priority but nice to recall)."
+  },
+  {
+    "email": "eric.s@example.vc",
+    "name": "Eric Schmidt",
+    "title": "Partner",
+    "company": "Example VC",
+    "notes": "Lead investor. Wrote first check at Seed. Prefers async written updates — calls are for decisions, not info."
+  },
+  {
+    "email": "elad.g@example.com",
+    "name": "Elad Gil",
+    "title": "Angel investor",
+    "company": "Solo",
+    "notes": "Pattern-matches across his portfolio. Useful for hiring + GTM. Time zone: PT. Prefers compressed agendas — get to the question fast."
+  },
+  {
+    "email": "jane.park@example.com",
+    "name": "Jane Park",
+    "title": "Sr PM",
+    "company": "Stripe",
+    "notes": "Recent intro via Elad. No prior history. Looking at API-platform companies."
+  }
+]

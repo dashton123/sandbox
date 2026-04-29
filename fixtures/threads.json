@@ -1,0 +1,117 @@
+{
+  "threads": {
+    "ginni.r@example.com": [
+      {
+        "subject": "Re: Q2 board prep",
+        "snippet": "Pls send the updated retention chart by Mon — want to walk through it with the comp committee before Wed.",
+        "last_message_at": "2026-04-28T22:14:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Re: VP Eng shortlist",
+        "snippet": "I know two of those candidates well. Happy to back-channel — but would push you to talk to a fourth name I'll send separately.",
+        "last_message_at": "2026-04-26T18:02:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Re: Pricing experiment results",
+        "snippet": "Numbers look directionally right. Two questions on the cohort definitions — see inline.",
+        "last_message_at": "2026-04-23T13:40:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Re: Annual review framework",
+        "snippet": "Approve. Use this with the leads. I'd add one more signal: peer-nominated 'force multiplier' moments.",
+        "last_message_at": "2026-04-15T11:00:00Z",
+        "direction": "inbound"
+      }
+    ],
+    "eric.s@example.vc": [
+      {
+        "subject": "Series B — metrics deck v3",
+        "snippet": "v3 is much tighter. Two open items: (a) the LTV/CAC slide still uses blended, please split by channel; (b) need 3 reference customers willing to take calls next week.",
+        "last_message_at": "2026-04-28T16:30:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Re: New competitor in space",
+        "snippet": "Saw the Forerunner-led round at ${competitor}. Thoughts? Doesn't change my conviction, but worth a 5-min framing.",
+        "last_message_at": "2026-04-25T20:11:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Intro: CFO candidate",
+        "snippet": "Sent over Maria's deck. She's looked at 30+ cos this year, would be a coup. Available next Thurs.",
+        "last_message_at": "2026-04-22T14:50:00Z",
+        "direction": "inbound"
+      }
+    ],
+    "elad.g@example.com": [
+      {
+        "subject": "Re: VP Eng comp",
+        "snippet": "Comp ranges I shared are 80th pctile for stage-matched. If you go higher, do it on equity not cash — easier to explain to the board later.",
+        "last_message_at": "2026-04-19T03:22:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Re: Enterprise GTM motion",
+        "snippet": "Two patterns from the portfolio: (1) hire a head of solutions before the 5th rep, (2) instrument deals from day 1, even if it feels heavy.",
+        "last_message_at": "2026-04-12T17:08:00Z",
+        "direction": "inbound"
+      },
+      {
+        "subject": "Re: Founder retreat invite",
+        "snippet": "I'll be there. Bring the pricing deck — want to compare notes with two other founders going through similar repricing.",
+        "last_message_at": "2026-04-05T15:45:00Z",
+        "direction": "inbound"
+      }
+    ],
+    "jane.park@example.com": [
+      {
+        "subject": "Intro from Elad",
+        "snippet": "Elad mentioned you might be open to a chat. I've been looking at API-platform companies for a while — would love to learn more.",
+        "last_message_at": "2026-04-27T19:20:00Z",
+        "direction": "inbound"
+      }
+    ]
+  },
+  "open_asks": {
+    "ginni.r@example.com": [
+      {
+        "description": "Send updated retention chart (Q2 board prep) before Wed",
+        "owed_by": "me",
+        "raised_at": "2026-04-28T22:14:00Z"
+      },
+      {
+        "description": "Take call with the fourth VP Eng candidate she's sending over",
+        "owed_by": "me",
+        "raised_at": "2026-04-26T18:02:00Z"
+      }
+    ],
+    "eric.s@example.vc": [
+      {
+        "description": "Split LTV/CAC by channel in metrics deck v3",
+        "owed_by": "me",
+        "raised_at": "2026-04-28T16:30:00Z"
+      },
+      {
+        "description": "Line up 3 reference customers for next week",
+        "owed_by": "me",
+        "raised_at": "2026-04-28T16:30:00Z"
+      },
+      {
+        "description": "Decide on Maria (CFO candidate) intro call for Thurs",
+        "owed_by": "me",
+        "raised_at": "2026-04-22T14:50:00Z"
+      }
+    ],
+    "elad.g@example.com": [
+      {
+        "description": "Bring pricing deck to founder retreat",
+        "owed_by": "me",
+        "raised_at": "2026-04-05T15:45:00Z"
+      }
+    ],
+    "jane.park@example.com": []
+  }
+}
