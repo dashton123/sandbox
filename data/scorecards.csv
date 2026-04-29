@@ -1,0 +1,59 @@
+candidate_id,interviewer,stage,rating,recommendation,feedback
+C001,priya,phone_screen,4,strong_yes,Clear communication and strong fundamentals.
+C001,marcus,onsite,4,strong_yes,Excellent system design with thoughtful tradeoffs.
+C001,jin,onsite,4,yes,Solid coding, finished early, good edge cases.
+C001,reza,onsite,3,yes,Reasonable problem solving though jumped to code a bit fast.
+C002,priya,phone_screen,4,yes,Good signal on fundamentals.
+C002,marcus,onsite,4,yes,Strong system design and tradeoffs.
+C002,jin,onsite,3,yes,Coding was correct but a little slow.
+C002,reza,onsite,2,no,Felt junior level; lacked depth on scaling questions.
+C003,priya,phone_screen,3,yes,Decent screen, clear communication.
+C003,reza,onsite,2,strong_no,Got stuck on the design, no tradeoffs and shallow design overall.
+C003,marcus,onsite,3,lean_yes,Good ideas but ran out of time.
+C003,jin,onsite,2,no,Bugs in the coding round and missed edge cases.
+C004,priya,phone_screen,3,yes,Communication was clear.
+C004,reza,onsite,2,strong_no,Didn't ask clarifying questions, jumped to code, too slow.
+C004,marcus,onsite,3,lean_yes,Reasonable design but lacked depth on scalability.
+C004,jin,onsite,3,yes,Coding was correct.
+C005,priya,phone_screen,4,strong_yes,Great phone screen, very clear.
+C005,reza,onsite,2,no,Lacks ownership and felt junior level.
+C005,marcus,onsite,2,no,Shallow design, no tradeoffs considered.
+C005,jin,onsite,3,lean_yes,Coding was fine.
+C006,priya,phone_screen,3,yes,Good screen.
+C006,reza,onsite,2,strong_no,Communication was unclear and rambling.
+C006,marcus,onsite,3,lean_yes,Design had promise but didn't finish.
+C007,priya,phone_screen,2,no,Missing fundamentals on basic data structures.
+C007,marcus,technical_screen,2,no,Bugs in the coding portion, off-by-one errors.
+C008,priya,phone_screen,3,yes,Clear communicator.
+C008,marcus,technical_screen,2,no,Didn't compile, ran out of time.
+C009,priya,phone_screen,2,strong_no,Hard to follow, unclear communication.
+C010,priya,phone_screen,2,no,Didn't know basic concepts; unfamiliar with our domain.
+C015,sam,phone_screen,4,strong_yes,Strong frontend fundamentals.
+C015,nico,onsite,4,strong_yes,Beautiful component design and great tradeoffs.
+C015,reza,onsite,3,yes,Solid coding.
+C015,jin,onsite,4,yes,Great problem solving.
+C016,sam,phone_screen,4,yes,Good signal.
+C016,nico,onsite,3,yes,Solid design.
+C016,reza,onsite,2,no,Felt junior; lacked depth in performance discussion.
+C016,jin,onsite,4,strong_yes,Excellent coding round.
+C017,sam,phone_screen,3,yes,Good communicator.
+C017,reza,onsite,2,strong_no,Got stuck and needed hints throughout.
+C017,nico,onsite,3,lean_yes,Design was fine but shallow on tradeoffs.
+C017,jin,onsite,3,yes,Coding was correct.
+C018,sam,phone_screen,3,yes,Decent screen.
+C018,reza,onsite,1,strong_no,No ownership, passive throughout, dismissive of teammates.
+C018,nico,onsite,3,lean_yes,Some good ideas but didn't drive the discussion.
+C019,sam,phone_screen,3,yes,Clear screen.
+C019,marcus,technical_screen,2,no,Bugs and incorrect solution.
+C022,priya,phone_screen,4,strong_yes,Great screen.
+C022,reza,onsite,2,strong_no,Lacks depth, not senior, shallow design.
+C022,marcus,onsite,3,lean_yes,Reasonable but didn't consider tradeoffs.
+C022,jin,onsite,3,yes,Coding fine.
+C023,priya,phone_screen,3,yes,Good screen.
+C023,reza,onsite,2,no,Didn't ask clarifying questions and rambling answers.
+C023,marcus,onsite,3,lean_yes,Decent design.
+C023,jin,onsite,3,yes,Coding fine.
+C024,priya,phone_screen,4,strong_yes,Strong fundamentals.
+C024,marcus,onsite,4,strong_yes,Excellent system design.
+C024,jin,onsite,4,yes,Great coding round.
+C024,reza,onsite,3,lean_yes,Solid problem solving.

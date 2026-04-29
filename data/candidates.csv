@@ -1,0 +1,26 @@
+candidate_id,role,source,furthest_stage,outcome
+C001,Backend Engineer,referral,hired,hired
+C002,Backend Engineer,linkedin,offer,in_progress
+C003,Backend Engineer,linkedin,onsite,rejected
+C004,Backend Engineer,inbound,onsite,rejected
+C005,Backend Engineer,referral,onsite,rejected
+C006,Backend Engineer,linkedin,onsite,withdrew
+C007,Backend Engineer,inbound,technical_screen,rejected
+C008,Backend Engineer,linkedin,technical_screen,rejected
+C009,Backend Engineer,inbound,phone_screen,rejected
+C010,Backend Engineer,recruiter,phone_screen,rejected
+C011,Backend Engineer,recruiter,recruiter_screen,rejected
+C012,Backend Engineer,inbound,applied,rejected
+C013,Backend Engineer,inbound,applied,rejected
+C014,Backend Engineer,inbound,applied,rejected
+C015,Frontend Engineer,referral,hired,hired
+C016,Frontend Engineer,linkedin,offer,in_progress
+C017,Frontend Engineer,linkedin,onsite,rejected
+C018,Frontend Engineer,inbound,onsite,rejected
+C019,Frontend Engineer,linkedin,technical_screen,rejected
+C020,Frontend Engineer,inbound,phone_screen,rejected
+C021,Frontend Engineer,inbound,applied,rejected
+C022,Data Engineer,referral,onsite,rejected
+C023,Data Engineer,referral,onsite,rejected
+C024,Data Engineer,linkedin,offer,in_progress
+C025,Data Engineer,inbound,phone_screen,rejected
