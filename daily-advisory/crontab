@@ -1,0 +1,6 @@
+# Brain Co. Daily Advisory Council — runs at 5:00 AM America/New_York
+# CRON_TZ handles EST/EDT automatically so the job stays at 5am ET year-round.
+# Replace /ABSOLUTE/PATH/TO with the absolute path to this repo on the host.
+
+CRON_TZ=America/New_York
+0 5 * * * /ABSOLUTE/PATH/TO/sandbox/daily-advisory/run.sh >> /ABSOLUTE/PATH/TO/sandbox/daily-advisory/run.log 2>&1
